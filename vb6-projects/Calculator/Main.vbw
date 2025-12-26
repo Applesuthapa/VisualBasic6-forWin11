@@ -1,0 +1,10 @@
+vbSystem = 38, 13, 638, 553, C
+vbMath2 = 0, 0, 672, 539, C
+vbPhysics = 95, 14, 733, 556, C
+vbStrings2 = 82, 9, 869, 719, C
+mthSymb = 32, 6, 738, 497, C
+mthComplex = 13, 5, 919, 718, C
+prvKeyboard = 1, 2, 764, 547, 
+prvCalculator = 14, -6, 784, 546, C
+frmMain = -10, 6, 717, 548, , 205, 30, 629, 516, C
+frmAbout = 44, 58, 748, 440, , 74, 136, 570, 445, C
